@@ -1,0 +1,7 @@
+matplotlib==3.8.0
+netCDF4==1.7.3
+numpy==1.26.4
+python-docx==1.2.0
+python-pptx==1.0.2
+requests==2.32.3
+xlsxwriter==3.2.9
